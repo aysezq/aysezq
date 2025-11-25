@@ -1,8 +1,8 @@
 # Merhaba, ben Ayşe Göksal 👋
 
-Ağ Güvenliği Stajyeri Adayıyım. Siber güvenlik alanında kariyer yapmak için teknik becerilerimi uygulamalı projelerle pekiştiriyorum. Özellikle **Python tabanlı güvenlik otomasyonları** ve **Web Uygulama Güvenliği (AppSec)** konularına odaklanıyorum.
+Ağ Güvenliği Stajyeri Adayıyım. Siber güvenlik alanında kariyer yapmak için teknik becerilerimi uygulamalı projelerle pekiştiriyorum. Özellikle **Python tabanlı güvenlik otomasyonları** ve ağ güvenliği konularına odaklanıyorum.
 
-Amacım, karmaşık güvenlik sorunlarına temiz, sürdürülebilir ve otomatik çözümler üretebilmektir.
+Amacım, karmaşık güvenlik sorunlarına temiz, sürdürülebilir ve otomatik çözümler üretebilmek ve uygulamalı güvenlik becerilerimi artırmaktır.
 
 ---
 
@@ -12,23 +12,23 @@ Güvenlik alanındaki çalışmalarıma destek olan temel yetkinliklerim:
 
 | Alan | Beceriler |
 | :--- | :--- |
-| **Programlama** | Python (Güvenlik otomasyonu, script yazımı), JavaScript, HTML/CSS |
+| **Programlama** | Python (Güvenlik script'leri), JavaScript, HTML/CSS |
 | **Ağ ve Sistem** | TCP/IP Temelleri, Temel Linux Komutları, Ağ İzleme Kavramları |
-| **Güvenlik Kavramları** | Güvenlik Açığı Taraması (Vulnerability Scanning), Temel Penetrasyon Testi Metodolojileri, Güvenli Yazılım Geliştirme (AppSec) Temelleri |
+| **Güvenlik Kavramları** | Güvenlik Açığı Taraması Temelleri, Penetrasyon Testi Metodolojileri (Giriş Seviyesi), Temel Güvenlik Protokolleri |
 
 ---
 
-## 📂 Öne Çıkan Portföy Projeleri
+## 🚀 Üzerinde Çalıştığım Projeler (Portföy Yol Haritası)
 
-Bu profil, uygulamalı siber güvenlik yeteneklerimi sergilemek için oluşturulmuştur. Yol haritasımdaki ilk iki temel proje:
+Bu projeler, teknik yeteneklerimi uygulamaya dökmek için aktif olarak geliştirdiğim temel portföy çalışmalarıdır:
 
 ### 1. Security Automation: Python Log Analyzer
 * **Odak:** Güvenlik Otomasyonu
-* **Açıklama:** Log dosyalarını (örneğin, başarısız SSH girişlerini) hızlıca tarayan ve kritik güvenlik olaylarını özetleyen bir Python script'i.
+* **Amaç:** Bir .log dosyasını analiz ederek başarısız giriş denemeleri (FAILED password) veya sistem hataları (CRITICAL) gibi kritik olayları hızlıca özetleyen bir Python script'i geliştirmek.
 
-### 2. AppSec: Basic Input Sanitizer
-* **Odak:** Web Uygulama Güvenliği
-* **Açıklama:** Kullanıcı girişlerini XSS (Cross-Site Scripting) gibi yaygın saldırılara karşı temizlemek (sanitize etmek) için tasarlanmış basit ve etkili bir Python fonksiyon seti.
+### 2. Applied Security: Basic Input Sanitizer
+* **Odak:** Uygulamalı Güvenlik / Güvenli Kodlama
+* **Amaç:** Web uygulamalarındaki kullanıcı girişlerindeki özel karakterleri temizleyerek (sanitizing) yaygın XSS saldırılarına karşı koruma sağlayan temel Python fonksiyonları oluşturmak.
 
 ---
 
@@ -36,9 +36,9 @@ Bu profil, uygulamalı siber güvenlik yeteneklerimi sergilemek için oluşturul
 
 Bu projeler ve potansiyel staj fırsatları hakkında konuşmak isterim.
 
-* **LinkedIn:** [Buraya Kendi LinkedIn Profil Bağlantınızı Ekleyin]
-* **E-posta:** [Buraya Kendi E-posta Adresinizi Ekleyin]
+* **LinkedIn:** [ayşe-zehra-göksal](https://www.linkedin.com/in/ayşe-zehra-göksal)
+* **E-posta:** azehra.goksal@gmail.com
 
 ---
 
-###### 💡 Not: Bu profil, sürekli öğrenme ve gelişimin bir yansımasıdır. Yeni projeler eklendikçe güncellenecektir.
+###### 💡 Not: Bu profil, sürekli öğrenme ve gelişimin bir yansımasıdır. Yeni projeler tamamlandıkça buradaki liste güncellenecektir.
